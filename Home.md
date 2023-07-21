@@ -22,7 +22,7 @@ Setting: `SPLogLevel` - Decides the log level which should be output to the RPT 
 Add to Description.ext
 `missionNamespace setvariable ["SPLogLevel", 3]`
 
-See here for more options: https://github.com/Toakan-Network/SimplePersist/wiki/Usage#logging
+See here for more options: https://github.com/Toakan-Network/SimplePersist/wiki/Settings
 
 ## Storage Locations.
 Currently this only supports 
