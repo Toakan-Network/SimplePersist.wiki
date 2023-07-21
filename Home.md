@@ -34,4 +34,4 @@ Setting: `SPSaveLocation` - Decides how the data will be stored.
 Add to Description.ext
 `profileNamespace getvariable ["SPSavelocation", 1]`
 
-See here for more information: https://github.com/Toakan-Network/SimplePersist/wiki/Settings#SaveLocation
+See here for more information: https://github.com/Toakan-Network/SimplePersist/wiki/Settings#StorageLocation
