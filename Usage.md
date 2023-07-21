@@ -15,9 +15,9 @@ When the server starts, you should see some INIT logging occur, as below.
 
 ## Logging
 SimplePersist uses built in logging to track information. There are three levels
-1 = Error
-2 = Information
-3 = Debug
+- 1 = Error
+- 2 = Information
+- 3 = Debug
 
 To enable Debug logging, use the following command in your Debug menu.
 - `missionNamespace setvariable ["LogLevel", 3]`
