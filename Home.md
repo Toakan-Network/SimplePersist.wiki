@@ -25,7 +25,7 @@ Add to Description.ext
 See here for more options: https://github.com/Toakan-Network/SimplePersist/wiki/Settings#logging
 
 ## Storage Locations.
-Currently this only supports 
+Currently Simple Persist only supports 
 - ProfileNameSpace
 - MissionProfileNameSpace.
 
