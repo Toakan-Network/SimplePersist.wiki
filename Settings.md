@@ -13,6 +13,9 @@ Or you can add your preferred LogLevel to the missions initServer.sqf using the 
 ## StorageLocation
 SimplePersist by default uses the MissionNameSpace in order to store information. 
 
+- 0 = Default MissionNameSpace
+- 1 = ProfileMissionNameSpace
+
 It is possible to switch this to use the ProfileMissionNameSpace, however doing so means that additional steps are required when building missons.
 In `Description.EXT`, you will need to set the following options.
 
