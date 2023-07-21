@@ -9,3 +9,20 @@ To enable Debug logging, use the following command in your Debug menu.
 - `missionNamespace setvariable ["SPLogLevel", 3]`
 
 Or you can add your preferred LogLevel to the missions initServer.sqf using the same command.
+
+## StorageLocation
+SimplePersist by default uses the MissionNameSpace in order to store information. 
+
+It is possible to switch this to use the ProfileMissionNameSpace, however doing so means that additional steps are required when building missons.
+In `Description.EXT`, you will need to set the following options.
+
+```
+profileNamespace getvariable ["SPSavelocation", 1];
+missionGroup="YourCampaignNameHere";
+```
+
+The missionGroup will tie your mission data to a specific file, which is required if you plan on using EDEN to modify the file after an operation or game session, but you want to keep your player data available.
+
+Doing this also splits off the storage from the main `vars` storage that ProfileNameSpace uses, so it is possible to set a different storage group for every mission, and not have them all interfere with each other.
+
+See the [Wiki](https://community.bistudio.com/wiki/saveMissionProfileNamespace) for more information on this.
