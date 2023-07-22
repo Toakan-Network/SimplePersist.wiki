@@ -17,7 +17,7 @@ SimplePersist by default uses the MissionNameSpace in order to store information
 - 1 = ProfileMissionNameSpace
 
 It is possible to switch this to use the ProfileMissionNameSpace, however doing so means that additional steps are required when building missons.
-In `Description.EXT`, you will need to set the following options.
+In `Description.EXT`, you will need to set the following options. Using the ProfileMissionNamespace is preferred when you want to store data per MAP/Mission because you are then able to change the missionGroup for each new map and your old save data will be retained. Think of this as specify which save slot you want to use :)
 
 ```
 missionGroup="YourCampaignNameHere";
