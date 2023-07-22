@@ -20,6 +20,7 @@ Within Simple Persist there are a few config options that you are able to set in
 Setting: `SPLogLevel` - Decides the log level which should be output to the RPT File for Simple Persist.
 
 Add to `initServer.sqf`
+
 `missionNamespace setvariable ["SPLogLevel", 3]`
 
 See here for more options: https://github.com/Toakan-Network/SimplePersist/wiki/Settings#logging
