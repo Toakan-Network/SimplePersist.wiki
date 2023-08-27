@@ -33,6 +33,6 @@ Currently Simple Persist only supports
 Setting: `SPSaveLocation` - Decides how the data will be stored. 
 
 Add to `initServer.sqf`
-`profileNamespace getvariable ["SPSavelocation", 1]`
+`profileNamespace setvariable ["SPSavelocation", 1]`
 
 See here for more information: https://github.com/Toakan-Network/SimplePersist/wiki/Settings#StorageLocation
