@@ -37,7 +37,8 @@ Add to `initServer.sqf`
 
 See here for more information: https://github.com/Toakan-Network/SimplePersist/wiki/Settings#StorageLocation
 
-#Role Based Storage
+
+# Role Based Storage
 ### For Role based saving.
 The following command will enable the server to utilise Role based saving, it needs to be added to `initServer.sqf`.
 profileNamespace setvariable ["SPSaveRoles", 1];
