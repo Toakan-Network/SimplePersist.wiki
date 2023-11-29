@@ -41,7 +41,7 @@ See here for more information: https://github.com/Toakan-Network/SimplePersist/w
 # Role Based Storage
 ### For Role based saving.
 The following command will enable the server to utilise Role based saving, it needs to be added to `initServer.sqf`.
-profileNamespace setvariable ["SPSaveRoles", 1];
+`profileNamespace setvariable ["SPSaveRoles", 1];`
 
 There is additional parameters which will then need to be added to each Playable Unit INIT in EDEN. 
 `this setvariable ["SPRoleID", "Unique ID"];`
