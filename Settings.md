@@ -25,7 +25,7 @@ missionGroup="YourCampaignNameHere";
 
 In `initServer.sqf`, you then need to set the following.
 ```
-profileNamespace getvariable ["SPSavelocation", 1];
+profileNamespace setvariable ["SPSavelocation", 1];
 ```
 
 The missionGroup will tie your mission data to a specific file, which is required if you plan on using EDEN to modify the file after an operation or game session, but you want to keep your player data available.
