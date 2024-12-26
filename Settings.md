@@ -34,3 +34,11 @@ The missionGroup will tie your mission data to a specific file, which is require
 Doing this also splits off the storage from the main `vars` storage that ProfileNameSpace uses, so it is possible to set a different storage group for every mission, and not have them all interfere with each other.
 
 See the [Wiki](https://community.bistudio.com/wiki/saveMissionProfileNamespace) for more information on this.
+
+### Deleting Data
+If you want to delete SP data, you will need to delete the Vars file which contains it.
+
+- If you are **_not_** using `SPSaveLocation = 1` this file will be the default `Server Profile.Vars` file.
+- If you are using `SPSaveLocation = 1` then the data is stored into the `<MissionGroup>.vars` file (The name is the same as your setting for MissionGroup).
+
+You can find more information here: [profileName](https://community.bistudio.com/wiki/profileName).
